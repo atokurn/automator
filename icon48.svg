@@ -1,0 +1,16 @@
+<svg width="48" height="48" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+  <rect width="48" height="48" fill="#4285f4" rx="6"/>
+  
+  <!-- Document lines representing prompts -->
+  <rect x="8" y="10" width="28" height="3" fill="white" rx="1.5"/>
+  <rect x="8" y="16" width="24" height="3" fill="white" rx="1.5"/>
+  <rect x="8" y="22" width="26" height="3" fill="white" rx="1.5"/>
+  <rect x="8" y="28" width="20" height="3" fill="white" rx="1.5"/>
+  
+  <!-- Automation arrow -->
+  <path d="M32 20 L38 26 L32 32" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  
+  <!-- Success checkmark circle -->
+  <circle cx="38" cy="38" r="6" fill="#34a853"/>
+  <path d="M35 38 L37 40 L41 36" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
